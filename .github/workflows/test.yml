@@ -1,0 +1,26 @@
+name: Tests
+
+on: push
+
+# The jobs run packages from PyPI, so they get no more than read access.
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ${{ matrix.os }}
+    strategy:
+      # Finish every combination, to show if a failure belongs to one system or version.
+      fail-fast: false
+      matrix:
+        # Not ubuntu-latest: GitHub has no Python 3.9 for Ubuntu 26.04.
+        os: [ubuntu-24.04, macos-latest]
+        # The oldest that the README promises, and the newest release that the pinned packages install on.
+        python: ["3.9", "3.15"]
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: ${{ matrix.python }}
+      - run: python -m pip install -r requirements.txt
+      - run: python -m unittest discover -s tests -v

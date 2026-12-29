@@ -98,3 +98,11 @@ docker build --target test .
 These tests use synthetic activity, temporary databases and provider fixtures. The runtime serves its UI assets locally, including map outlines derived from the [Natural Earth low-resolution dataset](https://www.naturalearthdata.com/).
 
 [Release notes](docs/release-0.2.md)
+
+## License
+
+Dayledger is released under the [MIT License](LICENSE). It includes work by others:
+
+- [Primer CSS](https://github.com/primer/css) is under the [MIT License](dayledger/static/vendor/Primer-LICENSE). It contains [normalize.css](https://github.com/necolas/normalize.css), also under the MIT License.
+- [Octicons](https://github.com/primer/octicons) are under the [MIT License](dayledger/static/vendor/Octicons-LICENSE).
+- The map outlines come from [Natural Earth](https://www.naturalearthdata.com/) and are in the [public domain](https://www.naturalearthdata.com/about/terms-of-use/).

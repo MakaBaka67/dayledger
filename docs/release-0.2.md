@@ -16,7 +16,7 @@ The first build answered gaming-versus-coding questions using five services. Thi
 
 The demo and test fixtures are synthetic. Live data coverage depends on authorization, provider visibility, available export formats and sync frequency. Steam estimates playtime from successive observations. GitHub counts commits separately from coding time. Statistical comparisons describe observed associations and report their sample sizes.
 
-A self-hosted install can use the local catalog immediately. Third-party Python connectors are reviewed and installed by the operator. Public directory hosting and public distribution are separate from this private repository release.
+A self-hosted install can use the local catalog immediately. Third-party Python connectors are reviewed and installed by the operator. This release does not include a public directory of connectors.
 
 ### Related projects
 
